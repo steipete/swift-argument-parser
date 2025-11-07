@@ -10,7 +10,7 @@
 //===----------------------------------------------------------------------===//
 
 /// A type that can be executed as part of a nested tree of commands.
-public protocol ParsableCommand: ParsableArguments {
+@preconcurrency public protocol ParsableCommand: ParsableArguments {
   /// Configuration for this command, including subcommands and custom help
   /// text.
   static var configuration: CommandConfiguration { get }

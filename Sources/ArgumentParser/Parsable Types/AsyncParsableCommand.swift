@@ -12,7 +12,7 @@
 /// A type that can be executed asynchronously, as part of a nested tree of
 /// commands.
 @available(macOS 10.15, macCatalyst 13, iOS 13, tvOS 13, watchOS 6, *)
-public protocol AsyncParsableCommand: ParsableCommand {
+@preconcurrency public protocol AsyncParsableCommand: ParsableCommand {
   /// The behavior or functionality of this command.
   ///
   /// Implement this method in your `ParsableCommand`-conforming type with the
